@@ -7,11 +7,11 @@ Valkyrie timeline:
 * September 2017: Data Mapper WG [second sprint report](https://github.com/samvera-labs/valkyrie/wiki/Community-Sprint-Report-%232-\(September-2017\)).
 * November 2017: Data Mapper WG [final/retrospective report](https://wiki.duraspace.org/display/samvera/Data+Mapper+Working+Group+Retrospective).
 * March 23, 2018: [Valkyrie 1.0](https://rubygems.org/gems/valkyrie/versions/1.0.0) released
-* May 8 2018: [Valkyrie 1.1](https://rubygems.org/gems/valkyrie/versions/1.1.0) released
-* August 10, 2018: [Valkyrie 1.2](https://rubygems.org/gems/valkyrie/versions/1.2.0) released
+* May 8, 2018: [Valkyrie 1.1](https://rubygems.org/gems/valkyrie/versions/1.1.0) released
+* August 29, 2018: [Valkyrie 1.2](https://rubygems.org/gems/valkyrie/versions/1.2.0) released
 
 Figgy timeline:
 * July 24, 2017: [First Figgy commit](https://github.com/pulibrary/figgy/commit/b2249fe0c9413dc03a66a3c555e952af28744636).
-* October 15 2017: First production ingest to Figgy
-* December 12 2017: Migration of data from plum to Figgy begins
-* April 24 2018: Plum (and it's fedora 4 instance) are turned off
+* October 15, 2017: First production ingest to Figgy
+* December 12, 2017: Migration of data from plum to Figgy begins
+* April 24, 2018: Plum (and it's fedora 4 instance) are turned off
