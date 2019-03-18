@@ -24,19 +24,3 @@ When a `ScannedResource` is saved with a `SimpleResourceChangeSet` it sets the `
     end
   end
 ```
-
-### Controller Support for Multiple ChangeSets
-
-```ruby
-class ScannedResourcesController < BaseResourceController
-# ...
-  def change_set_class
-    if params[:change_set] == "simple" || (resource_params && resource_params[:change_set] == "simple")
-      SimpleResourceChangeSet
-    else
-      self.class.change_set_class
-    end
-  end
-# ...
-end
-```
