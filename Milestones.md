@@ -14,4 +14,4 @@ Figgy timeline:
 * July 24, 2017: [First Figgy commit](https://github.com/pulibrary/figgy/commit/b2249fe0c9413dc03a66a3c555e952af28744636).
 * October 15, 2017: First production ingest to Figgy
 * December 12, 2017: Migration of data from plum to Figgy begins
-* April 24, 2018: Plum (and it's fedora 4 instance) are turned off
+* April 24, 2018: Plum (and its fedora 4 instance) are turned off
