@@ -16,4 +16,5 @@ macOS:
 ```bash
 mv /usr/local/var/postgres /usr/local/var/postgres.broken
 initdb /usr/local/var/postgres -E utf8
+brew services start postgresql
 ```
