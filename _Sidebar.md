@@ -10,6 +10,7 @@ Architecture
 Tutorials
 - [[FAQ troubleshooting|https://github.com/pulibrary/figgy/wiki/FAQ---troubleshooting]]
 - [[Harvesting Figgy|Harvesting Figgy]]
+- [[Changing a Collection Slug which is indexed in DPUL|https://github.com/pulibrary/figgy/wiki/Changing-a-Collection-Slug-which-is-already-indexed-in-DPUL]]
 
 Processes
 - [[User Workflows|Workflow]]
