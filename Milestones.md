@@ -15,3 +15,4 @@ Figgy timeline:
 * October 15, 2017: First production ingest to Figgy
 * December 12, 2017: Migration of data from plum to Figgy begins
 * April 24, 2018: Plum (and its fedora 4 instance) are turned off
+* April 2, 2020: Switched to [serverless-iiif](https://github.com/nulib/serverless-iiif) image server
